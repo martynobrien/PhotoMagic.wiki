@@ -6,7 +6,7 @@ The site will be multi-faceted.
 
 2) Customers will be able to search for photographers based on skills, location, availability, gender, languae and ratings.  Once found they can shortlist or bar based on their needs.  From this they will be able to book a photoshoot for weddings, portraits, baby and family and so on.
 
-3) The Gallery, in the gallery we will have thousand of photos that can be browsed on searched.  
+3) The Gallery, in the gallery we will have thousands of photos that can be browsed on searched.  
 
 4) Customers will be able to create "favorite galleries" add tags.
 
